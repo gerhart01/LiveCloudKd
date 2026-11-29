@@ -1,14 +1,14 @@
-# livecloudkd
+# LiveCloudKd
 
-Rust bindings for `hvlib.dll` from the [LiveCloudKd SDK](https://github.com/gerhart01/LiveCloudKdSdk).
+Rust bindings for `hvlib.dll` from the [LiveCloudKd SDK](https://github.com/gerhart01/LiveCloudKd/tree/master/LiveCloudKdSdk).
 
 Provides safe wrappers around the C API for reading and writing Hyper-V guest memory, translating addresses, and accessing virtual-processor registers — all from user mode on the host.
 
 ## Requirements
 
-- Windows 10/11 or Windows Server 2019/2022/2025 (host)
+- same as hvlib
 - Hyper-V enabled with at least one running VM
-- `hvlib.dll` and `hvmm.sys` from `[LiveCloudKdSdk\files\](https://github.com/gerhart01/LiveCloudKd/releases)` (included in the SDK)
+- `hvlib.dll` and `hvmm.sys` from LiveCloudKd distributive `[LiveCloudKd](https://github.com/gerhart01/LiveCloudKd/releases)` (included in the SDK)
 - The `hvlib.dll` must be in the same directory as your binary at runtime
 - Rust toolchain `stable-x86_64-pc-windows-msvc`
 
@@ -19,7 +19,7 @@ cargo build --release
 ```
 
 `build.rs` automatically passes the correct `/LIBPATH` to the linker pointing at
-`LiveCloudKdSdk\files\hvlib.lib`.  No manual linker flags are needed.
+`sdk\hvlib\hvlib.lib`.  No manual linker flags are needed.
 
 ## API overview
 

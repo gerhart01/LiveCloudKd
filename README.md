@@ -33,6 +33,7 @@ Hyper-V Memory Manager module for Powershell. [Link](https://github.com/gerhart0
 Hyper-V Memory Manager module for Python.     [Link](https://github.com/gerhart01/LiveCloudKd/tree/master/LiveCloudKdPy)  
 Hyper-V Memory Manager module for C#.         [Link](https://github.com/gerhart01/LiveCloudKd/tree/master/hvlibdotnet)  
 Hyper-V Memory Manager library API for C.     [Link](https://github.com/gerhart01/LiveCloudKd/tree/master/LiveCloudKdSdk)  
+Hyper-V Memory Manager library API for Rust.  [Link](https://github.com/gerhart01/LiveCloudKd/tree/master/LiveCloudKdRs)     
 
 Projects for building in one solution         [Link](https://gitlab.com/hvlib/sdk)  
 
@@ -123,7 +124,7 @@ You can view Windows Secure Kernel address space in static mode of Hyper-V VM wi
 
 1. Launch Hyper-V VM with guest OS VBS enable;  
 2. Launch LiveCloudKd in EXDI mode;  
-3. Enter ".reload /f securekernel.exe=addr" or ".reload /f securekernella57.exe=addr" to get securekernel symbols information. You can see securekernel image base address in output window.
+3. Enter ".reload /f securekernel.exe=addr" or ".reload /f securekernella57.exe=addr" to get securekernel symbols information. You can see Secure Kernel image base address in output window.
 
 ![](images/image04.png)
 
